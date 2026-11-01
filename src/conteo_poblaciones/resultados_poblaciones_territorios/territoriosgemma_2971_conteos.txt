@@ -1,0 +1,137 @@
+Distrito vulnerable: Uruca: 8
+Distrito vulnerable: Pavas: 26
+Distrito vulnerable: Hatillo: 6
+Distrito vulnerable: San Sebastián de San José: 3
+Distrito vulnerable: Los Guido: 6
+Distrito vulnerable: San Miguel de Desamparados: 10
+Distrito vulnerable: Purral: 13
+Distrito vulnerable: San Felipe de Alajuelita: 9
+Distrito vulnerable: León XIII: 6
+Distrito vulnerable: Tirrases: 12
+Distrito vulnerable: Alajuela: 46
+Distrito vulnerable: San José de Alajuela: 2
+Distrito vulnerable: San José de Upala: 9
+Distrito vulnerable: San Rafael de Alajuela: 5
+Distrito vulnerable: San Diego de La Unión: 1
+Distrito vulnerable: San Francisco de Heredia: 4
+Distrito vulnerable: San Francisco de Cartago: 6
+Distrito vulnerable: San Nicolás de Cartago: 3
+Distrito vulnerable: Agua Caliente: 2
+Distrito vulnerable: Aserrí: 7
+Distrito vulnerable: Llanos de Santa Lucía: 5
+Distrito vulnerable: San Isidro del General: 5
+Distrito vulnerable: Daniel Flores: 1
+Distrito vulnerable: San Pedro de Pérez Zeledón: 13
+Distrito vulnerable: Pejibaye: 3
+Distrito vulnerable: Cajón: 1
+Distrito vulnerable: La Amistad: 2
+Distrito vulnerable: Buenos Aires de Puntarenas: 17
+Distrito vulnerable: Potrero Grande: 1
+Distrito vulnerable: Palmar: 2
+Distrito vulnerable: Golfito: 39
+Distrito vulnerable: Guaycara: 6
+Distrito vulnerable: Pavón: 2
+Distrito vulnerable: San Vito: 10
+Distrito vulnerable: Sabalito: 5
+Distrito vulnerable: Corredor: 26
+Distrito vulnerable: Laurel: 5
+Distrito vulnerable: Quesada: 3
+Distrito vulnerable: Aguas Zarcas: 8
+Distrito vulnerable: Pital: 5
+Distrito vulnerable: Cutris: 1
+Distrito vulnerable: Pocosol: 1
+Distrito vulnerable: Upala: 18
+Distrito vulnerable: Pizote: 1
+Distrito vulnerable: Delicias: 1
+Distrito vulnerable: Los Chiles: 17
+Distrito vulnerable: Río Cuarto: 5
+Distrito vulnerable: Santa Isabel de Río Cuarto: 1
+Distrito vulnerable: Santa Rita de Río Cuarto: 0
+Distrito vulnerable: Puerto Viejo de Sarapiquí: 14
+Distrito vulnerable: La Virgen: 2
+Distrito vulnerable: Horquetas: 1
+Distrito vulnerable: Liberia: 73
+Distrito vulnerable: Nicoya: 46
+Distrito vulnerable: Santa Cruz: 65
+Distrito vulnerable: Veintisiete de Abril: 2
+Distrito vulnerable: Bagaces: 15
+Distrito vulnerable: Sardinal: 7
+Distrito vulnerable: Cañas: 12
+Distrito vulnerable: La Cruz: 27
+Distrito vulnerable: Santa Cecilia: 4
+Distrito vulnerable: Puntarenas: 99
+Distrito vulnerable: Lepanto: 4
+Distrito vulnerable: Barranca: 10
+Distrito vulnerable: Chacarita: 11
+Distrito vulnerable: El Roble: 8
+Distrito vulnerable: Quepos: 8
+Distrito vulnerable: Parrita: 5
+Distrito vulnerable: Jacó: 6
+Distrito vulnerable: Tárcoles: 9
+Distrito vulnerable: Limón: 121
+Distrito vulnerable: Valle La Estrella: 8
+Distrito vulnerable: Guápiles: 32
+Distrito vulnerable: Rita: 3
+Distrito vulnerable: Cariari: 7
+Distrito vulnerable: Siquirres: 33
+Distrito vulnerable: Sixaola: 19
+Distrito vulnerable: Cahuita: 16
+Distrito vulnerable: Bratsi: 4
+Distrito vulnerable: Batán: 9
+Distrito vulnerable: Chirripó: 9
+Distrito vulnerable: Telire: 2
+Territorio/comunidad: Salitre: 20
+Territorio/comunidad: Cabagra: 7
+Territorio/comunidad: Talamanca Bribrí: 20
+Territorio/comunidad: Këköldi: 4
+Territorio/comunidad: Boruca: 3
+Territorio/comunidad: Curré: 8
+Territorio/comunidad: Chirripó: 14
+Territorio/comunidad: Ujarrás: 4
+Territorio/comunidad: Tayni: 1
+Territorio/comunidad: Talamanca Cabécar: 38
+Territorio/comunidad: Telire: 4
+Territorio/comunidad: Bajo Chirripó: 5
+Territorio/comunidad: Nairi Awari: 4
+Territorio/comunidad: China Kicha: 11
+Territorio/comunidad: Matambú: 6
+Territorio/comunidad: Zapatón: 0
+Territorio/comunidad: Quitirrisí: 3
+Territorio/comunidad: Guatuso: 16
+Territorio/comunidad: Abrojo Montezuma: 0
+Territorio/comunidad: Osa: 45
+Territorio/comunidad: Conteburica: 6
+Territorio/comunidad: Coto Brus: 27
+Territorio/comunidad: Altos San Antonio: 0
+Territorio/comunidad: Térraba: 44
+Territorio/comunidad: El Coco Abajo: 0
+Territorio/comunidad: Playas del Coco: 2
+Territorio/comunidad: Santa Cecilia: 1
+Territorio/comunidad: Ostional: 2
+Territorio/comunidad: Nosara: 6
+Territorio/comunidad: Mansión: 0
+Territorio/comunidad: Quebrada Honda: 0
+Territorio/comunidad: San Antonio de Nicoya: 2
+Territorio/comunidad: Pueblo Nuevo: 14
+Territorio/comunidad: Cóbano: 5
+Territorio/comunidad: Montezuma: 0
+Territorio/comunidad: Malpaís: 0
+Territorio/comunidad: Santa Teresa: 0
+Territorio/comunidad: Barranca: 10
+Territorio/comunidad: El Carmen: 3
+Territorio/comunidad: Fray Casiano: 0
+Territorio/comunidad: Quebrada Ganado: 1
+Territorio/comunidad: Jacó: 4
+Territorio/comunidad: Pueblo Civil: 0
+Territorio/comunidad: Puerto Jiménez: 40
+Territorio/comunidad: Pavones: 1
+Territorio/comunidad: Zancudo: 0
+Territorio/comunidad: Cieneguita: 12
+Territorio/comunidad: Limoncito: 6
+Territorio/comunidad: Pacuare: 7
+Territorio/comunidad: Bataan: 1
+Territorio/comunidad: Estrada: 0
+Territorio/comunidad: Cocorí: 3
+Territorio/comunidad: La Alegría: 4
+Territorio/comunidad: Tortuguero: 6
+Territorio/comunidad: Barra del Colorado: 2
