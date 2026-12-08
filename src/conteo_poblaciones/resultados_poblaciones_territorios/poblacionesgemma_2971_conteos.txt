@@ -1,0 +1,37 @@
+Público general: 993
+Estudiantes: 1999
+Docentes: 1386
+Educación primaria: 745
+Educación secundaria: 865
+Educación superior: 1001
+Comunidad universitaria: 1292
+Personas adultas: 739
+Personas adultas mayores: 707
+Niñez: 923
+Adolescencia: 773
+Mujeres: 587
+Personas afrodescendientes: 24
+Pueblos indígenas: 299
+Personas con discapacidad: 257
+Personas sin hogar: 30
+Personas refugiadas: 40
+Personas migrantes: 160
+Diversidad sexual: 19
+Personas privadas de libertad: 36
+Personas campesinas: 92
+Personas pescadoras: 33
+Personas trabajadoras: 845
+Personas emprendedoras: 493
+Personas en situación de vulnerabilidad: 693
+Comunidad organizada: 469
+Arte y/o cultura: 106
+Negocios locales: 82
+Población residente: 2056
+Población rural: 395
+Población urbana: 115
+Población costera: 66
+Población fronteriza: 31
+Población de barrios marginales: 59
+Asentamientos informales: 17
+Comunidad LGBTQ+: 11
+Calles y espacio público: 29
