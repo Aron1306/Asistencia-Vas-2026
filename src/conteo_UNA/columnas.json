@@ -1,0 +1,9 @@
+{
+  "columnas": [
+    "titulo",
+    "nombre_area_conocimiento",
+    "nombre_subarea_conocimiento",
+    "nombre_sector_aplicacion",
+    "resumen"
+  ]
+}
